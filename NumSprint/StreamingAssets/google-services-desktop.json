@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677929464809",
+    "project_id": "num-sprint",
+    "storage_bucket": "num-sprint.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677929464809:android:9970428d005f599f595178",
+        "android_client_info": {
+          "package_name": "com.mathrace.rush.numsprint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyUjmQhfdA81kFD452pigbvbWbSp8wAtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
