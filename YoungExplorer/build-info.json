@@ -1,0 +1,88 @@
+{
+  "game": "YoungExplorer",
+  "appId": "1687151622803547",
+  "unityVersion": "2022.3.62f3",
+  "builtAtUtc": "2026-12-05T01:33:09.8731512Z",
+  "sdkMode": "preview",
+  "sdkVersion": "8.0",
+  "pluginCommit": "ec32ba76dc3716b3a08e4ebe15e5b5725488e005",
+  "files": [
+    {
+      "path": "Build/web.data",
+      "sha256": "63995551ab9d3fefaf513cb6f4ce5cf93325305f5e28b950adb3a152f28d35b2"
+    },
+    {
+      "path": "Build/web.framework.js",
+      "sha256": "552c1e99d8fe6222d9e21cebe77fa0c904ac0eac2eb75720a3ccee94aa8dbd6a"
+    },
+    {
+      "path": "Build/web.loader.js",
+      "sha256": "8e5e44b2fb9658e0d328e9d8251dc1343df430c8032517c37f2d79405794086b"
+    },
+    {
+      "path": "Build/web.wasm",
+      "sha256": "de53a9ab5fad50e97f8c64c7c0c1af607c1e46df8dadb2d56a971819555a1a6f"
+    },
+    {
+      "path": "facebook-config.json",
+      "sha256": "e512d685f9d0ec5868736a0f48c46e9e8d6e8434163bb32e6f1807d7f30d7f36"
+    },
+    {
+      "path": "fbapp-config.json",
+      "sha256": "c5a6dd671093e02c5fe4635cfe745d8987dfd6fb6ffe8cf6a44fef06786b63ac"
+    },
+    {
+      "path": "index.html",
+      "sha256": "731c8ae87b6e3930037416ad0ec909893e9c80ea20b7f1c6579735713733c609"
+    },
+    {
+      "path": "StreamingAssets/UnityServicesProjectConfiguration.json",
+      "sha256": "cc0c98cc3d08dc69d03f7f17ebdb3259dc2f64280a3d8a7ea6acdfacdd305b49"
+    },
+    {
+      "path": "TemplateData/favicon.ico",
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "TemplateData/fullscreen-button.png",
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+    },
+    {
+      "path": "TemplateData/progress-bar-empty-dark.png",
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "TemplateData/progress-bar-empty-light.png",
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "TemplateData/progress-bar-full-dark.png",
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "TemplateData/progress-bar-full-light.png",
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "TemplateData/style.css",
+      "sha256": "060e906711ebbb44dda2279a59e1141e754dc7b5e0f53b5a6f611956fffbb585"
+    },
+    {
+      "path": "TemplateData/unity-logo-dark.png",
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+    },
+    {
+      "path": "TemplateData/unity-logo-light.png",
+      "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7"
+    },
+    {
+      "path": "TemplateData/webgl-logo.png",
+      "sha256": "b30c3af2a4538c6edf5f2411953760641dfa257f2a4cc5b88d671aa243b1f12f"
+    },
+    {
+      "path": "local-fb-sdk.js",
+      "sha256": "bb087153a339f84036ef0aad875e2053892b268afd44f8340409c62b7d53d2d4"
+    }
+  ],
+  "repackagedAtUtc": "2026-12-05T03:56:42.962299+00:00"
+}
