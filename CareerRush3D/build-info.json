@@ -1,19 +1,19 @@
 {
     "game": "CareerRush3D",
-    "appId": "994549686727845",
+    "appId": "1813056979943999",
     "unityVersion": "2022.3.62f3",
-    "builtAtUtc": "2026-11-01T01:55:25.6314245Z",
+    "builtAtUtc": "2026-11-10T13:07:24.2017137Z",
     "sdkMode": "preview",
     "sdkVersion": "8.0",
     "pluginCommit": "ec32ba76dc3716b3a08e4ebe15e5b5725488e005",
     "files": [
         {
             "path": "Build/web.data",
-            "sha256": "1e2704d89263b922a30286abec1d8b0b90341b644671633453fec43464eca9a6"
+            "sha256": "b7bb9ea38f76a667119b0e4f0dfc47c36524f8499afbcd52bbd7e3bb17fc5aed"
         },
         {
             "path": "Build/web.framework.js",
-            "sha256": "801ec0324d75b5d0cb2a74c6f8a84de6bc3f645b4b680a83d6941c4d34e4b5b4"
+            "sha256": "5f58230089694fde2e06aefd9919cd46a47acf3310306fd3a417be6d3c57ce1d"
         },
         {
             "path": "Build/web.loader.js",
@@ -21,11 +21,11 @@
         },
         {
             "path": "Build/web.wasm",
-            "sha256": "240048f9a7073a411bd1a2c677a345fdcb07398b40e3be5b9c6441206c06cb1d"
+            "sha256": "0d6a24c25057f73883f9f6bc2519c144734bb7a83d4ea7e6a984c7a6c94ba169"
         },
         {
             "path": "facebook-config.json",
-            "sha256": "f251c05cb1382bc91a0c4d5d8c715368829248ab4a4554e524db0603e267a5c1"
+            "sha256": "09237f07c6307ab37b82956cc54c983ecb5df5f895666878796e3cdee9332b21"
         },
         {
             "path": "fbapp-config.json",

@@ -1,19 +1,19 @@
 {
     "game": "NumSprint",
-    "appId": "994549686727845",
+    "appId": "1467883585306574",
     "unityVersion": "2022.3.62f3",
-    "builtAtUtc": "2026-11-01T10:19:12.1325500Z",
+    "builtAtUtc": "2026-11-25T13:40:29.2117091Z",
     "sdkMode": "preview",
     "sdkVersion": "8.0",
     "pluginCommit": "ec32ba76dc3716b3a08e4ebe15e5b5725488e005",
     "files": [
         {
             "path": "Build/web.data",
-            "sha256": "d4a89c8cdddac33a5aa96b5358741edfbdc3a7632220be63a649f6eda7fcc613"
+            "sha256": "2b847463cad7edf88d565c748b74aa3b8c06b0a0908f75ee12f73ff14cf548b3"
         },
         {
             "path": "Build/web.framework.js",
-            "sha256": "d08fc457ce217a4b90a93de03d2dedef4dfa53a415a8ee9419c2a2e4cb7ff65b"
+            "sha256": "ced9668ae82032850302a2fe0ae0175e959d55a7f94b9d4a427b1f7124c07984"
         },
         {
             "path": "Build/web.loader.js",
@@ -21,11 +21,11 @@
         },
         {
             "path": "Build/web.wasm",
-            "sha256": "d5e6bf79b5ffbc593995dec2e417eea331b29256e322a281a9b116084f9c20a8"
+            "sha256": "481260e78d3bc722d936ca6151e31b15587b5dfd5e11582aaffd3e978d51ba9f"
         },
         {
             "path": "facebook-config.json",
-            "sha256": "cebf07420d4a7fa1209f6c40f6381f686a8cb14f9a0fef028f5a1b52c2eb6cdd"
+            "sha256": "a6ea4b78c36e54274a9d98900af1d72661d81f6b593e9ef288e7f378cf15c034"
         },
         {
             "path": "fbapp-config.json",

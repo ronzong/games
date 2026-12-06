@@ -1,19 +1,19 @@
 {
     "game": "SuppleGuy",
-    "appId": "994549686727845",
+    "appId": "2120319435267148",
     "unityVersion": "2022.3.62f3",
-    "builtAtUtc": "2026-11-01T09:58:15.1521740Z",
+    "builtAtUtc": "2026-11-10T14:26:03.4848642Z",
     "sdkMode": "preview",
     "sdkVersion": "8.0",
     "pluginCommit": "ec32ba76dc3716b3a08e4ebe15e5b5725488e005",
     "files": [
         {
             "path": "Build/web.data",
-            "sha256": "9ba92b5f926af3ebf4672645a4d46660b96bde67769c1bec460f1583cc23a276"
+            "sha256": "5c5c2f06a6ecde987ce302875191100e8d2e998181372fc8f49b5460d333c08c"
         },
         {
             "path": "Build/web.framework.js",
-            "sha256": "d3d310080dda4d50061175732701e5a9955ff038873d5723e45d7b1e943685ff"
+            "sha256": "1c7a9e0d44f9d7f3e609643a9620eb9a7c9d111a6f67ba9577c7737cfcb9ac0f"
         },
         {
             "path": "Build/web.loader.js",
@@ -21,11 +21,11 @@
         },
         {
             "path": "Build/web.wasm",
-            "sha256": "b757a0e75fe3c57bbb1612dde0a8b3586605b325e7f4d3758c05906e9b1c81f9"
+            "sha256": "7845bc729bd35ed2596287aec08aa1a98545d1b06a362719dee55a7e1c8f7fcc"
         },
         {
             "path": "facebook-config.json",
-            "sha256": "f251c05cb1382bc91a0c4d5d8c715368829248ab4a4554e524db0603e267a5c1"
+            "sha256": "07eedbd031428506251ba3b512d056b38de4dfe845cb4a07a9608e3aa2298f6b"
         },
         {
             "path": "fbapp-config.json",

@@ -1,6 +1,6 @@
 {
   "game": "WarfareFactory",
-  "appId": "994549686727845",
+  "appId": "1131701282843331",
   "unityVersion": "2022.3.62f3",
   "builtAtUtc": "2026-10-22T15:20:11.8760287Z",
   "sdkMode": "preview",
@@ -25,7 +25,7 @@
     },
     {
       "path": "facebook-config.json",
-      "sha256": "f251c05cb1382bc91a0c4d5d8c715368829248ab4a4554e524db0603e267a5c1"
+      "sha256": "eec99397c3e410da40bea468af9a96b8ea1102a8178e822380f1e359078a8d4b"
     },
     {
       "path": "fbapp-config.json",
@@ -108,5 +108,5 @@
       "sha256": "7e88e19b3263c3f8888cfda5455f4ed64ac5f67ea09896931ce299fa9b7d59f5"
     }
   ],
-  "repackagedAtUtc": "2026-10-22T15:27:40.263064+00:00"
+  "repackagedAtUtc": "2026-10-25T01:21:38.375766+00:00"
 }

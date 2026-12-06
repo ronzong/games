@@ -1,19 +1,19 @@
 {
   "game": "SnowballGuys",
-  "appId": "994549686727845",
+  "appId": "1875943236725446",
   "unityVersion": "2022.3.62f3",
-  "builtAtUtc": "2026-10-22T15:46:44.6940139Z",
+  "builtAtUtc": "2026-10-24T03:31:10.5723110Z",
   "sdkMode": "preview",
   "sdkVersion": "8.0",
   "pluginCommit": "ec32ba76dc3716b3a08e4ebe15e5b5725488e005",
   "files": [
     {
       "path": "Build/web.data",
-      "sha256": "cd6999b0dbc7c35c926e6e31fbff1382d75db8b9ef3d7afc86fd01f4c98e4e71"
+      "sha256": "8abf1ffd197cb4bd8ade5554ec13d4793d2399690aeea61fc7d6f068105f9c9d"
     },
     {
       "path": "Build/web.framework.js",
-      "sha256": "a87d8cf4df5431dbb2481dcc6a56c428e9adfd29d88e448d2204aaf6356adf54"
+      "sha256": "19a31a68d987f015f9fabcc7a2c31c6a7489a787ea94b4473104bac1e1bb6925"
     },
     {
       "path": "Build/web.loader.js",
@@ -21,11 +21,11 @@
     },
     {
       "path": "Build/web.wasm",
-      "sha256": "bd15ea4d092dbc13e753a13dd5df8956ee85a14e9dcaf3d654ae677291ef1ac7"
+      "sha256": "509b05b8cf53f142c4dab489f1319b1266bcea809154a768ddf1ed0061919257"
     },
     {
       "path": "facebook-config.json",
-      "sha256": "f251c05cb1382bc91a0c4d5d8c715368829248ab4a4554e524db0603e267a5c1"
+      "sha256": "c619dea891a020642deb203911583ba2d2f25aa49659c4a9c653e8b5dc7df88d"
     },
     {
       "path": "fbapp-config.json",
@@ -33,7 +33,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "dc08408a2e2b2e2c2b9d6a2d73a892afccf559c1920880868983a2542484c978"
+      "sha256": "799c0d7fd6358d7a6a3145ce8a701e0977c9c09cddd8985a137ee3be12996d4f"
     },
     {
       "path": "StreamingAssets/aa/AddressablesLink/link.xml",
@@ -45,7 +45,7 @@
     },
     {
       "path": "StreamingAssets/aa/settings.json",
-      "sha256": "b2ceb10de673f94c47e80696a5684ad18bd41f83b1f53333cd5e013c39b30e86"
+      "sha256": "98a9d90c504efa014122e26f2bbd5f72fc45be8ed5762aab9c34c32f65f7c692"
     },
     {
       "path": "StreamingAssets/aa/WebGL/defaultlocalgroup_assets_all_397e5270515e810154321d5359270612.bundle",
@@ -96,5 +96,5 @@
       "sha256": "19cf6e17160c6fac8b574ff5bc0769757b1839ca0c0e3b1988180bc966525113"
     }
   ],
-  "repackagedAtUtc": "2026-10-22T15:52:29.094946+00:00"
+  "repackagedAtUtc": "2026-10-25T01:54:21.136897+00:00"
 }
