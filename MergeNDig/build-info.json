@@ -2,18 +2,18 @@
     "game": "MergeNDig",
     "appId": "2180390866202789",
     "unityVersion": "2022.3.62f3",
-    "builtAtUtc": "2026-11-21T23:51:05.3140031Z",
+    "builtAtUtc": "2026-12-09T00:52:08.1757700Z",
     "sdkMode": "preview",
     "sdkVersion": "8.0",
     "pluginCommit": "ec32ba76dc3716b3a08e4ebe15e5b5725488e005",
     "files": [
         {
             "path": "Build/web.data",
-            "sha256": "b20169c026ec8ba378921ec3f80155ffefeaf106beb6b9c016649c1ff5d31f69"
+            "sha256": "c7954c8327602c5066ae7a65f14053d9f9d3899dca9aac51663d522b2aacd25a"
         },
         {
             "path": "Build/web.framework.js",
-            "sha256": "0b76de7fb9462de7dcf1562e54bac5ae7b80970dc21501cdb455de92b9eb5e6b"
+            "sha256": "c2835c2f72b21e20662e07f659283416bb73169f5a580a05d81f61131a6a1e43"
         },
         {
             "path": "Build/web.loader.js",
@@ -21,7 +21,7 @@
         },
         {
             "path": "Build/web.wasm",
-            "sha256": "29ba0f9145094e27940e55bbf36d2a2c41148ffc5ea545e24a6036802a5d03fc"
+            "sha256": "15f1fee9416bbd40305131bfd9bfbb813a8dad2d0e00368d8169fb55ba3d295e"
         },
         {
             "path": "facebook-config.json",
